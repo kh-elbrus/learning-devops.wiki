@@ -1,0 +1,12 @@
+
+* [Home](https://github.com/kh-elbrus/learning-devops/wiki)
+* [Programming language](https://github.com/kh-elbrus/learning-devops/wiki/Programming-Language)
+* [OS concepts](https://github.com/kh-elbrus/learning-devops/wiki/OS-Concepts)
+* [Managing servers](https://github.com/kh-elbrus/learning-devops/wiki/Managing-Servers)
+* [Networking & security](https://github.com/kh-elbrus/learning-devops/wiki/Networking-&-Security)
+* [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
+* [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
+* [CI/CD tools](https://github.com/kh-elbrus/learning-devops/wiki/CI-CD-Tools)
+* [Monitoring](https://github.com/kh-elbrus/learning-devops/wiki/Monitoring)
+* [Cloud providers](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers)
+* [DevOps interview](https://github.com/kh-elbrus/learning-devops/wiki/Interview)
