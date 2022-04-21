@@ -12,6 +12,13 @@ Education process will follow by concept described on this roadmap:
 
 ### Useful resources 
 
+#### Books 
+
+- Google DevOps & SRE
+  - [Building Secure & Reliable Systems](https://static.googleusercontent.com/media/sre.google/en//static/pdf/building_secure_and_reliable_systems.pdf)
+  - [Site Reliability Workbook](https://sre.google/workbook/table-of-contents/)
+  - [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/)
+
 #### Courses:
 
 - Jenkins 
