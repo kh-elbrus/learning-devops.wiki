@@ -2,6 +2,8 @@
 
 ### Summary 
 
+//TODO: write a short and informative summary of this project
+
 ### Learning roadmap 
 
 Education process will follow by concept described on this roadmap:
