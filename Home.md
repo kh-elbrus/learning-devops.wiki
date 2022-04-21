@@ -23,6 +23,8 @@ Courses:
 - General
   - [Continuous Delivery & DevOps](https://www.coursera.org/learn/uva-darden-continous-delivery-devops?irclickid=VAaVFG3-wxyIR%3AXUviV4E0NZUkGXAQXzBxYFzg0&irgwc=1&utm_medium=partners&utm_source=impact&utm_campaign=3294490&utm_content=b2c)
 
+---
+
 Articles:
 
 - Spotify
@@ -64,6 +66,8 @@ Articles:
   - [DevSecOps Talks](https://t.me/devsecops_weekly)
   - [aws_notes](https://t.me/aws_notes)
 
+---
+
 YouTube:
 
 - just me and opensource
@@ -96,6 +100,8 @@ YouTube:
   - [Jenkins](https://www.youtube.com/watch?v=cyb10iplv7U&list=PLg5SS_4L6LYvQbMrSuOjTL1HOiDhUE_5a)
   - [Kubernetes](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
   - [Interview](https://www.youtube.com/watch?v=EHEfVNBf-wg&list=PLg5SS_4L6LYuu1RAT4l1tCkZrJzkIaNgL)
+
+---
 
 Awesome lists:
 
