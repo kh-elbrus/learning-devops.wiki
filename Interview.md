@@ -26,22 +26,23 @@
 22. What is the difference between a registry and a repository?
 23. What is the difference between container virtualization and regular hypervisor virtualization?
 24. Best security practices in docker, docker-compose, dockerfile and etc
-25. What is the different between a cmd and entrypoint in Dockerfile?
-26. Can you explain the architecture of Jenkins?
-27. Tell me about the hardest day you had in your past
-28. What is the difference between aws regions and availability zones?
-29. Difference between TCP and UDP
-30. What happen when you enter google.com. 
-31. Linux system administration commands
-32. What is load average in Linux top command?
-33. What is Kubernetes?
-34. How are Kubernetes and Docker related?
-35. What are the main components of Kubernetes architecture?
-36. What is a cluster of containers in Kubernetes? 
-37. What is a node in Kubernetes?
-38. Explain the working of the master node in Kubernetes?
-39. What is a pod in Kubernetes?
-
+25. What is the different between CMD and ENTRYPOINT in Dockerfile?
+26. What is the different between ADD and COPY in Dockerfile?
+27. Can you explain the architecture of Jenkins?
+28. CI/CD – tell me about different strategies of deploying to different environment   
+29. Tell me about the hardest day you had in your past
+30. What is the difference between aws regions and availability zones?
+31. Difference between TCP and UDP
+32. What happen when you enter google.com. 
+33. Linux system administration commands
+34. What is load average in Linux top command?
+35. What is Kubernetes?
+36. How are Kubernetes and Docker related?
+37. What are the main components of Kubernetes architecture?
+38. What is a cluster of containers in Kubernetes? 
+39. What is a node in Kubernetes?
+40. Explain the working of the master node in Kubernetes?
+41. What is a pod in Kubernetes?
 
 ### Resources
 
