@@ -34,6 +34,14 @@
 30. What happen when you enter google.com. 
 31. Linux system administration commands
 32. What is load average in Linux top command?
+33. What is Kubernetes?
+34. How are Kubernetes and Docker related?
+35. What are the main components of Kubernetes architecture?
+36. What is a cluster of containers in Kubernetes? 
+37. What is a node in Kubernetes?
+38. Explain the working of the master node in Kubernetes?
+39. What is a pod in Kubernetes?
+
 
 ### Resources
 
@@ -42,3 +50,4 @@
 - [DevOps Interview Questions](https://www.interviewbit.com/devops-interview-questions/#infrastructure-as-code-concept)
 - [Ультимативный гайд по собеседованию DevOps-инженеров — что спрашивать и к чему готовиться](https://habr.com/ru/company/rebrainme/blog/527782/)
 - [Load Average в Linux: разгадка тайны](https://habr.com/ru/company/vk/blog/335326/)
+- [Understanding Kubernetes Architecture](https://www.simplilearn.com/tutorials/kubernetes-tutorial/kubernetes-architecture)
