@@ -2,37 +2,38 @@
 
 ### Questions faced during interview
 
-What is a subnet mask?
-What is DHCP & architecture?
-What is the main job of the ARP?
-What is TCP/IP?
-What is DNS & DNS architecture?
-What is multicast routing?
-What is TCP Three-Way Handshake?
-What are the fundamental differences between DevOps & Agile?
-What is the difference between continuous delivery and continuous deployment?
-What is the role of configuration management in DevOps?
-Explain the difference between a centralized and distributed version control system (VCS)
-Explain the difference between git fetch and git pull
-What is Git stash?
-Explain the concept of branching in Git
-What is the difference between Git Merge and Git Rebase 
-Explain the architecture of Docker
-What are containers?
-What are the advantages of Docker over virtual machines?
-How exactly are docker technology different from virtualization? What are the benefits?
-How do we share Docker containers with different nodes?
-Explain the differences between Docker images and Docker containers.
-What is the difference between a registry and a repository?
-What is the difference between container virtualization and regular hypervisor virtualization?
-Best security practices in docker, docker-compose, dockerfile and etc
-What is the different between a cmd and entrypoint in Dockerfile?
-Can you explain the architecture of Jenkins?
-Tell me about the hardest day you had in your past
-What is the difference between aws regions and availability zones?
-Difference between TCP and UDP
-What happen when you enter google.com. 
-Linux system administration commands
+1. What is a subnet mask?
+2. What is DHCP & architecture?
+3. What is the main job of the ARP?
+4. What is TCP/IP?
+5. What is DNS & DNS architecture?
+6. What is multicast routing?
+7. What is TCP Three-Way Handshake?
+8. What are the fundamental differences between DevOps & Agile?
+9. What is the difference between continuous delivery and continuous deployment?
+10. What is the role of configuration management in DevOps?
+11. Explain the difference between a centralized and distributed version control system (VCS)
+12. Explain the difference between git fetch and git pull
+13. What is Git stash?
+14. Explain the concept of branching in Git
+15. What is the difference between Git Merge and Git Rebase 
+16. Explain the architecture of Docker
+17. What are containers?
+18. What are the advantages of Docker over virtual machines?
+19. How exactly are docker technology different from virtualization? What are the benefits?
+20. How do we share Docker containers with different nodes?
+21. Explain the differences between Docker images and Docker containers.
+22. What is the difference between a registry and a repository?
+23. What is the difference between container virtualization and regular hypervisor virtualization?
+24. Best security practices in docker, docker-compose, dockerfile and etc
+25. What is the different between a cmd and entrypoint in Dockerfile?
+26. Can you explain the architecture of Jenkins?
+27. Tell me about the hardest day you had in your past
+28. What is the difference between aws regions and availability zones?
+29. Difference between TCP and UDP
+30. What happen when you enter google.com. 
+31. Linux system administration commands
+32. What is load average in Linux top command?
 
 ### Resources
 
@@ -40,3 +41,4 @@ Linux system administration commands
 - [Top DevOps Interview Questions You Must Prepare In 2022](https://www.edureka.co/blog/interview-questions/top-devops-interview-questions-2016/)
 - [DevOps Interview Questions](https://www.interviewbit.com/devops-interview-questions/#infrastructure-as-code-concept)
 - [Ультимативный гайд по собеседованию DevOps-инженеров — что спрашивать и к чему готовиться](https://habr.com/ru/company/rebrainme/blog/527782/)
+- [Load Average в Linux: разгадка тайны](https://habr.com/ru/company/vk/blog/335326/)
