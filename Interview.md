@@ -9,6 +9,7 @@
 5. What is DNS & DNS architecture?
 6. What is multicast routing?
 7. What is TCP Three-Way Handshake?
+8. How to calculate subnets and hosts using a subnet mask
 8. What are the fundamental differences between DevOps & Agile?
 9. What is the difference between continuous delivery and continuous deployment?
 10. What is the role of configuration management in DevOps?
