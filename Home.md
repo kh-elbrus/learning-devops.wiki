@@ -10,7 +10,7 @@ Education process will follow by concept described on this roadmap:
 
 ### Useful resources 
 
-Courses:
+#### Courses:
 
 - Jenkins 
   - [Jenkins, From Zero To Hero: Become a DevOps Jenkins Master](https://www.udemy.com/course/jenkins-from-zero-to-hero/?ranMID=39197&ranEAID=JVFxdTr9V80&ranSiteID=JVFxdTr9V80-MIpuLgjf6sVY8LHcWpPTpg&LSNPUBID=JVFxdTr9V80&utm_source=aff-campaign&utm_medium=udemyads)
@@ -25,7 +25,7 @@ Courses:
 
 ---
 
-Articles:
+#### Articles:
 
 - Spotify
 
@@ -68,7 +68,7 @@ Articles:
 
 ---
 
-YouTube:
+#### YouTube:
 
 - just me and opensource
   - [Learn Docker](https://www.youtube.com/watch?v=MbenLNMMl-4&list=PL34sAs7_26wO2pVeB-2xdI76Tp8t704UN)
@@ -103,7 +103,7 @@ YouTube:
 
 ---
 
-Awesome lists:
+#### Awesome lists:
 
 - [Awesome devops](https://github.com/wmariuss/awesome-devops)
 - [DevOpsLinks is Awesome](https://faun.pub/devopslinks-is-awesome-2bff5b7f6152)
