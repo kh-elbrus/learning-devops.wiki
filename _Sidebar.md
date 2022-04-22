@@ -10,4 +10,5 @@
 * [CI/CD tools](https://github.com/kh-elbrus/learning-devops/wiki/CI-CD-Tools)
 * [Monitoring](https://github.com/kh-elbrus/learning-devops/wiki/Monitoring)
 * [Cloud providers](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers)
+* [DevOps & SRE books](https://github.com/kh-elbrus/learning-devops/wiki/DevOps-&-SRE-Books)
 * [DevOps interview](https://github.com/kh-elbrus/learning-devops/wiki/Interview)
