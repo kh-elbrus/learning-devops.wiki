@@ -5,16 +5,185 @@
 ### General
 
 #### What are the fundamental differences between DevOps & Agile?
+
+DevOps is a culture that allows the development and the operations team to work together. This results in continuous development, testing, integration, deployment, and monitoring of the software throughout the lifecycle. 
+
+Agile is a software development methodology that focuses on iterative, incremental, small, and rapid releases of software, along with customer feedback. It addresses gaps and conflicts between the customer and developers.
+
+DevOps addresses gaps and conflicts between the Developers and IT Operations.
+
 #### What is the difference between continuous delivery and continuous deployment?
+
+Continuous Delivery:
+
+- Ensures code can be safely deployed on to production
+- Ensures business applications and services function as expected
+- Delivers every change to a production-like environment through rigorous automated testing
+
+Continuous Deployment:
+
+- Every change that passes the automated tests is deployed to production automatically
+- Makes software development and the release process faster and more robust
+- There is no explicit approval from a developer and requires a developed culture of monitoring
+
+![image](https://user-images.githubusercontent.com/32587640/167071667-9a602283-db56-4ea2-8fa4-5d465bd3ead7.png)
+
 #### What is the role of configuration management in DevOps?
-#### Tell me about the hardest day you had in your past
+
+Configuration management (CM) is basically a practice of systematic handling of the changes in such a way that system does not lose its integrity over a period of time. This involves certain policies, techniques, procedures, and tools for evaluating change proposals, managing them, and tracking their progress along with maintaining appropriate documentation for the same.
+
+CM helps in providing administrative and technical directions to the design and development of the appreciation.
+
+Role:
+
+- Enables management of and changes to multiple systems.
+- Standardizes resource configurations, which in turn, manage IT infrastructure.
+- It helps with the administration and management of multiple servers and maintains the integrity of the entire infrastructure.
 
 ### Network
 
 #### What is a subnet mask?
+
+A subnet mask is a 32-bit number created by setting host bits to all 0s and setting network bits to all 1s. In this way, the subnet mask separates the IP address into the network and host addresses.
+
+The “255” address is always assigned to a broadcast address, and the “0” address is always assigned to a network address. Neither can be assigned to hosts, as they are reserved for these special purposes.
+
+The IP address, subnet mask and gateway or router comprise an underlying structure—the Internet Protocol—that most networks use to facilitate inter-device communication.
+
 #### What is DHCP & architecture?
+
+Dynamic Host Configuration Protocol (DHCP) is a network management protocol used in TCP/IP networks to dynamically assign IP addresses and other related configuration information to network devices.
+
+Dynamic Host Configuration Protocol(DHCP) is an application layer protocol which is used to provide: 
+ 
+- Subnet Mask (Option 1 – e.g., 255.255.255.0)
+- Router Address (Option 3 – e.g., 192.168.1.1)
+- DNS Address (Option 6 – e.g., 8.8.8.8)
+- Vendor Class Identifier (Option 43 – e.g., ‘unifi’ = 192.168.1.9 ##where unifi = controller)
+
+DHCP is based on a client-server model and based on discovery, offer, request, and ACK. 
+
+DHCP port number for server is 67 and for the client is 68. 
+It is a Client server protocol which uses UDP services. 
+IP address is assigned from a pool of addresses. 
+In DHCP, the client and the server exchange mainly 4 DHCP messages in order to make a connection, also called DORA process, but there are 8 DHCP messages in the process. 
+
+These messages are given as below:
+
+1. DHCP discover message
+2. DHCP offer message
+3. DHCP request message
+4. DHCP acknowledgement message
+5. DHCP negative acknowledgement message
+6. DHCP decline
+7. DHCP release
+8. DHCP inform
+
+![image](https://user-images.githubusercontent.com/32587640/167075606-20179e79-a05d-4503-b499-a23f692317ac.png)
+
+![image](https://user-images.githubusercontent.com/32587640/167075632-c704963e-04c2-414d-aac2-a65e52e83fef.png)
+
 #### What is the main job of the ARP?
+
+Address Resolution Protocol is one of the most important protocols of the network layer in the OSI model which helps in finding the MAC(Media Access Control) address given the IP address of the system i.e. the main duty of the ARP is to convert the 32-bit IP address(for IPv4) to 48-bit address i.e. the MAC address.
+
+![image](https://user-images.githubusercontent.com/32587640/167077448-ca7167a5-e9a0-4a5c-ad35-f7771a24cf59.png)
+
+It is useful to:
+
+- detect IP conflicts
+- update other machines' ARP tables
+- troubleshoot connection issues
+
+ARP:
+
+- The Reverse Address Resolution Protocol - translates Layer 2 addresses to Layer 3 addresses. It is obsolete and replaced by BOOTP, which was later superseded by the Dynamic Host Configuration Protocol (DHCP).
+- ARP is vulnerable - it does not authenticate ARP requests and ARP responses. And since the network interfaces on computers support gratuitous requests/responses an ARP spoofing attack is possible.
+- In IPv6 Neighbor Discovery Protocol and Secure Neighbor Discovery protocols are used instead of ARP
+
 #### What is TCP/IP?
+
+The TCP/IP model is the conceptual model and set of communications protocols used in the Internet and computer networks. TCP/IP model describes communication between two points using TCP/IP protocols.
+
+![image](https://user-images.githubusercontent.com/32587640/167078661-2bd7eba3-97fd-48b1-8317-024db82abf7a.png)
+
+Data Encapsulation is adding a bit of additional information to the user data packet and preparing the information for being delivered in the network.
+Each layer adds its own information to data and passes the result to the next layer.
+
+![image](https://user-images.githubusercontent.com/32587640/167078925-6d526aeb-87f3-40d8-ad19-b372274488b9.png)
+
+Application Layer
+
+The Application layer includes the protocols used by most applications for providing user services or exchanging application data over the network connections established by the lower level protocols. The application layer in the TCP/IP model is often compared as equivalent to a combination of the Session, Presentation, and Application layers of the OSI model.
+
+Protocols:
+HTTP, HTTPS, FTP, DHCP, DNS and etc
+
+Transport Layer
+
+The Transport layer is analogous to the transport layer of the OSI model. It is responsible for end-to-end communication and error-free delivery of data.
+
+Important functions:
+
+- Division into segments and numbers them to make a sequence.
+- Delivery to the correct process on the destination machine.
+- Arrival without any error.
+
+Protocols:
+TCP, UDP
+
+Internet layer
+
+The Internet layer has the responsibility of sending packets across potentially multiple networks. Internetworking requires sending data from the source
+network to the destination network.
+
+Important functions:
+
+- Host addressing and identification.
+- Packet routing.
+
+Protocols:
+IP, ARP, ICMP, IGMP
+
+Data-link layer
+
+Data-link layer defines how the data should be sent physically through the network. This layer is also called a network access layer.
+
+Important functions:
+
+- Physical addressing
+- Framing packets
+- Preparing packets for transmission
+- Transmit the frames to the physical layer and over a transmission medium
+
+Protocols:
+Ethernet, Wi-Fi, xDSL
+
+![image](https://user-images.githubusercontent.com/32587640/167079404-1972b665-2c0d-4976-bf4c-9aff64e47336.png)
+
+![image](https://user-images.githubusercontent.com/32587640/167079460-94b84c59-72e3-409c-a665-80217a86065e.png)
+
+Difference between OSI and TCP/IP models
+
+TCP/IP:
+
+- TCP refers to Transmission Control Protocol.
+- TCP/IP has 4 layers.
+- TCP/IP follow a horizontal approach.
+- TCP/IP uses both session and presentation 
+- layer in the application layer itself
+- TCP/IP developed protocols then model.
+
+OSI:
+
+- OSI refers to Open Systems Interconnection.
+- OSI has 7 layers
+- OSI follows a vertical approach.
+- OSI uses different session and presentation layers
+- OSI developed model then protocol.
+
+![image](https://user-images.githubusercontent.com/32587640/167079919-73963bf2-e23d-482e-bcae-7e05e6673747.png)
+
 #### What is DNS & DNS architecture?
 #### What is multicast routing?
 #### What is TCP Three-Way Handshake?
