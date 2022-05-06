@@ -185,6 +185,27 @@ OSI:
 ![image](https://user-images.githubusercontent.com/32587640/167079919-73963bf2-e23d-482e-bcae-7e05e6673747.png)
 
 #### What is DNS & DNS architecture?
+
+A DNS, short for domain name system, is used to resolve a particular domain name to its IP equivalent.
+Domain names (e.g. epam.com) are simply used to be more easily read and remembered by humans, however, all domain names are associated with a particular IP address. This can be compared to a phonebook where a person's name would correspond to the domain name (e.g. yourwebsite.com) and their phone number would correspond to the website's IP (e.g. 159.x.x.x).
+
+![image](https://user-images.githubusercontent.com/32587640/167081118-c39b540f-5dcc-4cf6-8474-e7207becf394.png)
+
+DNS resolving steps
+
+- Website request
+- Ask resolver
+- Ask root server
+- Ask TLD server
+- Ask authoritative name servers
+- Cache the IP and return it to the browser
+
+![image](https://user-images.githubusercontent.com/32587640/167081375-960ee66b-5c8b-4af1-9f7f-0318b31d3a04.png)
+
+DNS records
+
+![image](https://user-images.githubusercontent.com/32587640/167082749-db07ec79-6fee-48a1-ae16-1429e942bb69.png)
+
 #### What is multicast routing?
 #### What is TCP Three-Way Handshake?
 #### How to calculate subnets and hosts using a subnet mask
