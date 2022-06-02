@@ -125,7 +125,7 @@ The Transport layer is analogous to the transport layer of the OSI model. It is 
 
 Important functions:
 
-- Division into segments and numbers them to make a sequence.
+- Division into segments and number them to make a sequence.
 - Delivery to the correct process on the destination machine.
 - Arrival without any error.
 
@@ -225,22 +225,96 @@ DNS records
 #### Explain the architecture of Docker
 #### What are containers?
 #### What are the advantages of Docker over virtual machines?
-#### How exactly are docker technology different from virtualization? What are the benefits?
+#### How exactly is docker technology different from virtualization? What are the benefits?
 #### How do we share Docker containers with different nodes?
 #### Explain the differences between Docker images and Docker containers.
 #### What is the difference between container virtualization and regular hypervisor virtualization?
 #### Best security practices in docker, docker-compose, dockerfile and etc
 #### What is the different between CMD and ENTRYPOINT in Dockerfile?
-#### What is the different between ADD and COPY in Dockerfile?
+
+You cannot override the ENTRYPOINT instruction by adding command-line parameters to the docker run command. By opting for this instruction, you imply that the container is specifically built for such use.
+
+ENTRYPOINT 
+
+```Dockerfile
+FROM ubuntu
+MAINTAINER DevOps
+RUN apt-get update
+ENTRYPOINT ["echo", "Hello World"]
+```
+
+Command:
+
+```sh
+$ sudo docker build .
+$ sudo docker images
+$ sudo docker run [container_name] 
+
+---
+
+Hello world
+
+---
+
+$ sudo docker run [container_name] DevOps
+
+--- 
+
+Hello world DevOps
+```
+CMD 
+
+```
+FROM ubuntu
+MAINTAINER DevOps
+RUN apt-get update
+CMD ["echo", "Hello World"]
+```
+
+Command:
+
+```sh
+$ sudo docker build .
+$ sudo docker images
+$ sudo docker run [image_name] 
+
+---
+
+Hello world
+
+---
+
+$ sudo docker run [image_name] hostname
+
+---
+
+kali Linux
+```
+
+#### What is the difference between ADD and COPY in Dockerfile?
+
+COPY and ADD are both Dockerfile instructions that serve similar purposes. They let you copy files from a specific location into a Docker image.
+
+COPY takes in an src and destination. It only lets you copy in a local or directory from your host (the machine-building the Docker image) into the Docker image itself.
+
+```
+COPY <src> <dest>
+```
+
+ADD  lets you do that too, but it also supports 2 other sources. First, you can use a URL instead of a local file/directory. Secondly, you can extract tar from the source directory into the destination.
+
+```
+ADD <src> <dest>
+```
 
 #### CI/CD
 
 #### Can you explain the architecture of Jenkins?
-#### Tell me about different strategies of deploying to different environment   
+#### Tell me about different strategies for deploying to a different environment   
 
 ### Clouds
 
-#### What is the difference between aws regions and availability zones?
+#### What is the difference between AWS regions and availability zones?
  
 ### SysOps
  
