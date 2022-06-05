@@ -12,6 +12,7 @@ Stop docker containers
 
 ```sh
 $ docker stop $(docker ps -q -a)
+```
 
 Remove all docker containers
 
