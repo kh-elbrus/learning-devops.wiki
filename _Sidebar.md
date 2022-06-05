@@ -11,4 +11,5 @@
 * [Monitoring](https://github.com/kh-elbrus/learning-devops/wiki/Monitoring)
 * [Cloud providers](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers)
 * [DevOps & SRE books](https://github.com/kh-elbrus/learning-devops/wiki/DevOps-&-SRE-Books)
+* [DevOps Cheat Sheet](https://github.com/kh-elbrus/learning-devops/wiki/Cheat-Sheet)
 * [DevOps interview](https://github.com/kh-elbrus/learning-devops/wiki/Interview)
