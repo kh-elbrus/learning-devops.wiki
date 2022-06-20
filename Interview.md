@@ -214,23 +214,25 @@ DNS records
 #### Difference between TCP and UDP
 #### What happen when you enter google.com. 
 
+---
+
 ### Version Control Systems
 
 #### Explain the difference between a centralized and distributed version control system (VCS)
 
-The main difference between centralized & decentralized is that centralized version control system has only one master server, which store a copy of project with necessary information: history of commits, git logs, etc on its self. But decentralized version control system has a lot of middle-points of server/hosts where copy of project can be store with necessary information, and actions of developers can be divided: on one host developer can only commit their code, on the next one developer can push or pull changes for remote repository. 
+The main difference between centralized & decentralized is that a centralized version control system has only one master server, which stores a copy of the project with the necessary information: history of commits, git logs, etc on itself. But decentralized version control system has a lot of middle-points of server/hosts where copy of project can be store with necessary information, and actions of developers can be divided: on one host developer can only commit their code, on the next one developer can push or pull changes for remote repository. 
 
 #### Explain the difference between git fetch and git pull
 
-Git fetch command means that all changes which detected in remote repository can be fetch to the local repository but not merging into local files, but pull means that all changes that have been detected in remote repository will be merge into local files with replacing information.  
+Git fetch command means that all changes detected in the remote repository can be fetched to the local repository but not merged into local files, but pull means that all changes that have been detected in the remote repository will be merged into local files by replacing information.  
 
 #### What is Git stash? 
 
-Git stash is a built-in command with the distributed Version control tool in Git that locally stores all the most recent changes in a workspace and resets the state of the workspace to the prior commit state.
+Git stash is a built-in command with the distributed version control tool in Git that locally stores all the most recent changes in a workspace and resets the state of the workspace to the prior commit state.
 
 #### What is the difference between Git Merge and Git Rebase 
 
-The main point is that merge used for getting clear and understandable logs, we should use `merge` if we know that our git logs are important & other team mates will interact with it. But rebase command can be used when we totally sure that git logs are not so important and other people will not interact with it. All things in logs! 
+The main point is that merge is used for getting clear and understandable logs, we should use `merge` if we know that our git logs are important & other teammates will interact with them. But rebase command can be used when we totally sure that git logs are not so important and other people will not interact with them. All things in logs! 
 
 ---
 
@@ -403,14 +405,59 @@ You only need the single Dockerfile. You don’t need a separate build script, e
 
 #### CI/CD
 
-#### Can you explain the architecture of Jenkins?
+#### Can you explain the architecture of Jenkins? 
+
+The architecture of Jenkins is divided into a few components: 
+
+- End users/Browsers
+- Agents
+- Command-line CLI
+- Web user interface 
+- HTTP endpoints 
+- Remoting 
+- Stapler: security, routing, requests processing 
+- Business layer: models, processing, scheduling 
+- Storage layer: XML files on JENKINS_HOME  
+
+Architecture diagram 
+
+  ┌─────────────────────────────────────────┐   ┌─────────────────────┐   ┌─────────────┐
+  │    Automation, machine to machine       │   │ End users/Browsers  │   │    Agents   │
+  │    command line prompt (curl, wget..)   │   │                     │   │             │
+  └─────────▲─────────────────────▲─────────┘   └───────────▲─────────┘   └───────▲─────┘
+            │                     │                         │                     │
+            │                     │                         │                     │
+            │                     │                         │                     │
+┌───────────▼───────────┬─────────▼───────────┬─────────────▼───────────┬─────────▼──────┐
+│   Command line CLI    │   HTTP Endpoints    │  Web user interface     │    Remoting    │
+├───────┬───────────────│                     │                         │                │
+│  SSH  │   websocket   │                     │  (Jelly /Groovy views)  │                │
+│       │   or HTTP     │                     │                         │                │
+│       ├───────────────┴─────────────────────┴─────────────────────────┤                │
+│       │                                                               │                │
+│       │       Stapler: security, routing, requests processing         │                │
+│       │                                                               │                │
+├───────┴───────────────────────────────────────────────────────────────┴────────────────┤
+│                                                                                        │
+│                       Business layer: models, processing, scheduling                   │
+│                                                                                        │
+├────────────────────────────────────────────────────────────────────────────────────────┤
+│                                                                                        │
+│                      Storage layer: XML files on JENKINS_HOME                          │
+│                                                                                        │
+└────────────────────────────────────────────────────────────────────────────────────────┘
+
 #### Tell me about different strategies for deploying to a different environment   
+
+There are many different approaches to branching, but we can set upping different branches in Code Version Control System with many triggers: create branch for QA, Testing group, DevOps, Developers and etc after triggering some action it will pull our code for example into Jenkins or Github Action, where we can manipulate them in future, deploy code to the necessary environment, run tests, and etc
 
 ---
 
 ### Clouds
 
 #### What is the difference between AWS regions and availability zones?
+
+AWS regions mean that EC2 or host or server will be geographically located in chosen AWS region/Datacenter, but an availability zone means some kind of isolation from different networks and located in the AWS region.
 
 ---
 
