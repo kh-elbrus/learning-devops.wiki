@@ -40,6 +40,8 @@ Role:
 - Standardizes resource configurations, which in turn, manage IT infrastructure.
 - It helps with the administration and management of multiple servers and maintains the integrity of the entire infrastructure.
 
+---
+
 ### Network
 
 #### What is a subnet mask?
@@ -215,15 +217,27 @@ DNS records
 ### Version Control Systems
 
 #### Explain the difference between a centralized and distributed version control system (VCS)
+
+The main difference between centralized & decentralized is that centralized version control system has only one master server, which store a copy of project with necessary information: history of commits, git logs, etc on its self. But decentralized version control system has a lot of middle-points of server/hosts where copy of project can be store with necessary information, and actions of developers can be divided: on one host developer can only commit their code, on the next one developer can push or pull changes for remote repository. 
+
 #### Explain the difference between git fetch and git pull
-#### What is Git stash?
-#### Explain the concept of branching in Git
+
+Git fetch command means that all changes which detected in remote repository can be fetch to the local repository but not merging into local files, but pull means that all changes that have been detected in remote repository will be merge into local files with replacing information.  
+
+#### What is Git stash? 
+
+Git stash is a built-in command with the distributed Version control tool in Git that locally stores all the most recent changes in a workspace and resets the state of the workspace to the prior commit state.
+
 #### What is the difference between Git Merge and Git Rebase 
+
+The main point is that merge used for getting clear and understandable logs, we should use `merge` if we know that our git logs are important & other team mates will interact with it. But rebase command can be used when we totally sure that git logs are not so important and other people will not interact with it. All things in logs! 
+
+---
 
 ### Docker things
 
 #### Explain the architecture of Docker
-
+ 
 Docker uses a client-server architecture. 
 The Docker client talks to the Docker daemon, which does the heavy lifting of building, running, and distributing your Docker containers. 
 The Docker client and daemon can run on the same system, or you can connect a Docker client to a remote Docker daemon. 
@@ -392,14 +406,20 @@ You only need the single Dockerfile. You don’t need a separate build script, e
 #### Can you explain the architecture of Jenkins?
 #### Tell me about different strategies for deploying to a different environment   
 
+---
+
 ### Clouds
 
 #### What is the difference between AWS regions and availability zones?
- 
+
+---
+
 ### SysOps
  
 #### Linux system administration commands
 #### What is load average in Linux top command?
+
+---
 
 ### Kubernetes 
 
@@ -410,6 +430,8 @@ You only need the single Dockerfile. You don’t need a separate build script, e
 #### What is a node in Kubernetes?
 #### Explain the working of the master node in Kubernetes?
 #### What is a pod in Kubernetes?
+
+---
 
 ### Resources
 
