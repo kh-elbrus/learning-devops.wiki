@@ -72,3 +72,17 @@ Kubernetes is open-source software that enables you to deploy and manage contain
 
 When using AWS Fargate, you do not need to provision or manage servers. AWS Fargate manages your server infrastructure for you. You can focus more on innovating and developing your applications, and you pay only for the resources that are required to run your containers.
 
+## AWS Region & Availability zones
+
+The region is a geographically isolated areas and contains availability zones. For example in London, Paris, Dublin and etc. There are a few reasons to make a decision on which region to take:
+
+- Compliance 
+- Proximity 
+- Available services in this region 
+- Pricing 
+
+An availability Zone is a group of Data Centers in one Region that can provide good & available communication to EC2 instances, for example, the distance between one data center and the other one is about 10 miles, and if will happen some kind of natural disaster or cyber threat activity our EC2 instances will be available for getting access.  
+
+![image](https://user-images.githubusercontent.com/32587640/174745257-70beb373-8f9a-476a-ad2f-99245316be07.png)
+
+
