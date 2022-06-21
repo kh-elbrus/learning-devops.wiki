@@ -9,7 +9,9 @@
 * [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
 * [CI/CD tools](https://github.com/kh-elbrus/learning-devops/wiki/CI-CD-Tools)
 * [Monitoring](https://github.com/kh-elbrus/learning-devops/wiki/Monitoring)
-* [Cloud providers - Azure](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers---Azure)
+* Cloud Providers
+  * [AWS](https://github.com/kh-elbrus/learning-devops/wiki/AWS-Cloud-Practitioner-Essentials)
+  * [Azure](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers---Azure)
 * [DevOps & SRE books](https://github.com/kh-elbrus/learning-devops/wiki/DevOps-&-SRE-Books)
 * [DevOps Cheat Sheet](https://github.com/kh-elbrus/learning-devops/wiki/Cheat-Sheet)
 * [DevOps interview](https://github.com/kh-elbrus/learning-devops/wiki/Interview)
