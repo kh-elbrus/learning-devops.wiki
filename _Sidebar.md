@@ -7,7 +7,8 @@
 * [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
 * [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
 * [CI/CD tools](https://github.com/kh-elbrus/learning-devops/wiki/CI-CD-Tools)
-* [Monitoring](https://github.com/kh-elbrus/learning-devops/wiki/Monitoring)
+* Monitoring
+  * [Grafana](https://github.com/kh-elbrus/learning-devops/wiki/Grafana)
 * Cloud Providers
   * [AWS](https://github.com/kh-elbrus/learning-devops/wiki/AWS-Cloud-Practitioner-Essentials)
   * [Azure](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers---Azure)
