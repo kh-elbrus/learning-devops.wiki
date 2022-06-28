@@ -14,4 +14,13 @@
   * [Azure](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers---Azure)
 * [DevOps & SRE books](https://github.com/kh-elbrus/learning-devops/wiki/DevOps-&-SRE-Books)
 * [DevOps Cheat Sheet](https://github.com/kh-elbrus/learning-devops/wiki/Cheat-Sheet)
-* [DevOps interview](https://github.com/kh-elbrus/learning-devops/wiki/Interview)
+* DevOps interview
+  * [General](https://github.com/kh-elbrus/learning-devops/wiki/Interview)
+  * [Network](https://github.com/kh-elbrus/learning-devops/wiki/Network)
+  * [Version control systems](https://github.com/kh-elbrus/learning-devops/wiki/Version-Control-Systems)
+  * [Docker](https://github.com/kh-elbrus/learning-devops/wiki/Docker)
+  * [Continuous integration & delivery](https://github.com/kh-elbrus/learning-devops/wiki/Continuous-integration-&-delivery)
+  * [Amazon Web Services](https://github.com/kh-elbrus/learning-devops/wiki/AWS)
+  * [Linux administration](https://github.com/kh-elbrus/learning-devops/wiki/Linux-administration)
+  * [Kubernetes](https://github.com/kh-elbrus/learning-devops/wiki/Kubernetes)
+  
