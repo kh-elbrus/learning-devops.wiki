@@ -9,6 +9,7 @@
 * [CI/CD tools](https://github.com/kh-elbrus/learning-devops/wiki/CI-CD-Tools)
 * Monitoring
   * [Grafana](https://github.com/kh-elbrus/learning-devops/wiki/Grafana)
+  * [Prometheus](https://github.com/kh-elbrus/learning-devops/wiki/Prometheus)
 * Cloud Providers
   * [AWS](https://github.com/kh-elbrus/learning-devops/wiki/AWS-Cloud-Practitioner-Essentials)
   * [Azure](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers---Azure)
