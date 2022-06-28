@@ -5,6 +5,7 @@
 * [Managing servers](https://github.com/kh-elbrus/learning-devops/wiki/Managing-Servers)
 * Command line
   * [Powershell](https://github.com/kh-elbrus/learning-devops/wiki/Powershell)
+  * [Bash](https://github.com/kh-elbrus/learning-devops/wiki/Bash)
 * [Networking & security](https://github.com/kh-elbrus/learning-devops/wiki/Networking-&-Security)
 * [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
 * [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
