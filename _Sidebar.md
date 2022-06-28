@@ -8,6 +8,7 @@
 * Networking & security
   * [Basics](https://github.com/kh-elbrus/learning-devops/wiki/Basics)
   * [HTTP & HTTPS](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-HTTP-&-HTTPS)
+  * [FTP](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-FTP)
   * [SSH](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-SSH)
 * [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
 * [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
