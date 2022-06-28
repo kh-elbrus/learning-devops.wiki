@@ -7,6 +7,7 @@
   * [Bash](https://github.com/kh-elbrus/learning-devops/wiki/Bash)
 * [Networking & security](https://github.com/kh-elbrus/learning-devops/wiki/Networking-&-Security)
   * [HTTP & HTTPS](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-HTTP-&-HTTPS)
+  * [SSH](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-SSH)
 * [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
 * [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
 * [CI/CD tools](https://github.com/kh-elbrus/learning-devops/wiki/CI-CD-Tools)
