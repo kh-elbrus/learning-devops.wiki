@@ -1,4 +1,6 @@
-### CI/CD
+```
+Note: These are questions I faced during the interview process!
+```
 
 #### Can you explain the architecture of Jenkins? 
 
@@ -16,31 +18,7 @@ The architecture of Jenkins is divided into a few components:
 
 Architecture diagram 
 
-  ┌─────────────────────────────────────────┐   ┌─────────────────────┐   ┌─────────────┐
-  │    Automation, machine to machine       │   │ End users/Browsers  │   │    Agents   │
-  │    command line prompt (curl, wget..)   │   │                     │   │             │
-  └─────────▲─────────────────────▲─────────┘   └───────────▲─────────┘   └───────▲─────┘
-            │                     │                         │                     │
-            │                     │                         │                     │
-            │                     │                         │                     │
-┌───────────▼───────────┬─────────▼───────────┬─────────────▼───────────┬─────────▼──────┐
-│   Command line CLI    │   HTTP Endpoints    │  Web user interface     │    Remoting    │
-├───────┬───────────────│                     │                         │                │
-│  SSH  │   websocket   │                     │  (Jelly /Groovy views)  │                │
-│       │   or HTTP     │                     │                         │                │
-│       ├───────────────┴─────────────────────┴─────────────────────────┤                │
-│       │                                                               │                │
-│       │       Stapler: security, routing, requests processing         │                │
-│       │                                                               │                │
-├───────┴───────────────────────────────────────────────────────────────┴────────────────┤
-│                                                                                        │
-│                       Business layer: models, processing, scheduling                   │
-│                                                                                        │
-├────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                        │
-│                      Storage layer: XML files on JENKINS_HOME                          │
-│                                                                                        │
-└────────────────────────────────────────────────────────────────────────────────────────┘
+![image](https://user-images.githubusercontent.com/32587640/176131168-1b19599a-7b4b-4875-987d-6754c0d1a74e.png)
 
 #### Tell me about different strategies for deploying to a different environment   
 
