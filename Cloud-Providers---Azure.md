@@ -1,6 +1,6 @@
 ## Azure DevOps 
 
-Useful resources
+Quick access to resources
 * [Overview](https://azure.microsoft.com/ru-ru/services/devops/#overview)
 * [Azure DevOps Pipelines docs](https://docs.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops)
 
