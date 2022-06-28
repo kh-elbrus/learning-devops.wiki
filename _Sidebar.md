@@ -11,9 +11,22 @@
   * [FTP](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-FTP)
   * [SSH](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-SSH)
   * [SMTP, IMAPS, POP3S](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-SMTP,-IMAPS,-POP3S)
-* [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
-* [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
-* [CI/CD tools](https://github.com/kh-elbrus/learning-devops/wiki/CI-CD-Tools)
+* Setupping applications
+  * [Reverse proxy](https://github.com/kh-elbrus/learning-devops/wiki/Reverse-proxy)
+  * [Forward proxy](https://github.com/kh-elbrus/learning-devops/wiki/Forward-proxy)
+  * [Caching servers](https://github.com/kh-elbrus/learning-devops/wiki/Caching-server)
+  * [Load balancer](https://github.com/kh-elbrus/learning-devops/wiki/Load-balancer)
+  * [Firewalls](https://github.com/kh-elbrus/learning-devops/wiki/Load-balancer)
+* Infrastructure as code
+  * [Terraform](https://github.com/kh-elbrus/learning-devops/wiki/Terraform)
+* Containers
+  * [Docker](https://github.com/kh-elbrus/learning-devops/wiki/Containers:-Docker)
+* Container orchestration
+  * [Kubernetes](https://github.com/kh-elbrus/learning-devops/wiki/Container-orchestration:-kubernetes)
+* Configuration management
+  * [Ansible](https://github.com/kh-elbrus/learning-devops/wiki/Ansible)
+* CI/CD tools
+  * [Jenkins](https://github.com/kh-elbrus/learning-devops/wiki/Jenkins)
 * Monitoring
   * [Grafana](https://github.com/kh-elbrus/learning-devops/wiki/Grafana)
   * [Prometheus](https://github.com/kh-elbrus/learning-devops/wiki/Prometheus)
