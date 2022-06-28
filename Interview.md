@@ -1,6 +1,4 @@
-![image](https://user-images.githubusercontent.com/32587640/164398371-47a042b1-7d64-4280-881a-bebb8614d0ef.png)
-
-## Questions faced during interview
+## Questions I faced during interview
 
 ### General
 
