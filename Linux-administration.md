@@ -1,3 +1,7 @@
+```
+Note: These are questions I faced during the interview process!
+```
+
 ### SysOps
  
 #### Linux system administration commands
