@@ -1,7 +1,6 @@
-Welcome to the Bash page! 
+## Bash 
 
-
-List of running services:
+### List of running services:
 
 ```sh
 $ systemctl --type=service
