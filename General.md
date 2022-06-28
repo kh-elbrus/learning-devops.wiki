@@ -1,6 +1,6 @@
-## Questions I faced during interview
-
-### General
+```
+Note: These are questions I faced during the interview process!
+```
 
 #### What are the fundamental differences between DevOps & Agile?
 
