@@ -5,7 +5,8 @@
 * Command line
   * [Powershell](https://github.com/kh-elbrus/learning-devops/wiki/Powershell)
   * [Bash](https://github.com/kh-elbrus/learning-devops/wiki/Bash)
-* [Networking & security](https://github.com/kh-elbrus/learning-devops/wiki/Networking-&-Security)
+* Networking & security
+  * [Basics](https://github.com/kh-elbrus/learning-devops/wiki/Basics)
   * [HTTP & HTTPS](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-HTTP-&-HTTPS)
   * [SSH](https://github.com/kh-elbrus/learning-devops/wiki/Protocol:-SSH)
 * [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
