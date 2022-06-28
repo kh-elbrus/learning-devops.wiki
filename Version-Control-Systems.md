@@ -1,8 +1,10 @@
-### Version Control Systems
+```
+Note: These are questions I faced during the interview process!
+```
 
 #### Explain the difference between a centralized and distributed version control system (VCS)
 
-The main difference between centralized & decentralized is that a centralized version control system has only one master server, which stores a copy of the project with the necessary information: history of commits, git logs, etc on itself. But decentralized version control system has a lot of middle-points of server/hosts where copy of project can be store with necessary information, and actions of developers can be divided: on one host developer can only commit their code, on the next one developer can push or pull changes for remote repository. 
+The main difference between centralized & decentralized is that a centralized version control system has only one master server, which stores a copy of the project with the necessary information: history of commits, git logs, etc on itself. But decentralized version control system has a lot of middle-points of server/hosts where a copy of the project can be stored with the necessary information, and the actions of developers can be divided: on one host developers can only commit their code, on the next one developer can push or pull changes for the remote repository. 
 
 #### Explain the difference between git fetch and git pull
 
