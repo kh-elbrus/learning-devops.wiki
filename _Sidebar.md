@@ -3,7 +3,8 @@
 * Programming languages
   * [Python 3.x](https://github.com/kh-elbrus/learning-devops/wiki/Python-3.x)
 * [Managing servers](https://github.com/kh-elbrus/learning-devops/wiki/Managing-Servers)
-* [Learn to live in terminal: bash & powershell](https://github.com/kh-elbrus/learning-devops/wiki/Learn-to-live-in-terminal)
+* Command line
+  * [Powershell](https://github.com/kh-elbrus/learning-devops/wiki/Powershell)
 * [Networking & security](https://github.com/kh-elbrus/learning-devops/wiki/Networking-&-Security)
 * [Setupping applications](https://github.com/kh-elbrus/learning-devops/wiki/Setupping-Applications)
 * [Infrastructure as code](https://github.com/kh-elbrus/learning-devops/wiki/Infrastructure-as-Code)
