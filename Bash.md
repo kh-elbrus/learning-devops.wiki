@@ -1,5 +1,3 @@
-## Bash 
-
 ### List of running services:
 
 ```sh
