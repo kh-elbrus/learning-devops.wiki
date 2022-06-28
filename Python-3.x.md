@@ -11,6 +11,8 @@ Boto3 library quick search
 
 ### AWS & boto3 notes
 
+Ready to use my own python scripts -> [github repo](https://github.com/kh-elbrus/python-aws-automation)
+
 ```
 # Notes ...
 ```
