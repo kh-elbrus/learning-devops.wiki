@@ -2,11 +2,11 @@
 
 ### Summary 
 
-//TODO: write a short and informative summary of this project
+This project is a collection of DevOps fundamentals knowledge that I got while working as a DevOps engineer. 
 
 ### Learning roadmap 
 
-Education process will follow by concept described on this roadmap:
+The education process will follow by concept described on this roadmap:
 
 ![image](https://user-images.githubusercontent.com/32587640/164377255-869bf0cf-3462-44ef-a119-cd3d084f59ab.png)
 
