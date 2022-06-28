@@ -2,7 +2,6 @@
 * [Home](https://github.com/kh-elbrus/learning-devops/wiki)
 * Programming languages
   * [Python 3.x](https://github.com/kh-elbrus/learning-devops/wiki/Python-3.x)
-* [Managing servers](https://github.com/kh-elbrus/learning-devops/wiki/Managing-Servers)
 * Command line
   * [Powershell](https://github.com/kh-elbrus/learning-devops/wiki/Powershell)
   * [Bash](https://github.com/kh-elbrus/learning-devops/wiki/Bash)
