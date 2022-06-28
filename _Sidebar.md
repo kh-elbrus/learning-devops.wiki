@@ -1,7 +1,6 @@
 
 * [Home](https://github.com/kh-elbrus/learning-devops/wiki)
 * [Programming language](https://github.com/kh-elbrus/learning-devops/wiki/Programming-Language)
-* [OS concepts](https://github.com/kh-elbrus/learning-devops/wiki/OS-Concepts)
 * [Managing servers](https://github.com/kh-elbrus/learning-devops/wiki/Managing-Servers)
 * [Learn to live in terminal: bash & powershell](https://github.com/kh-elbrus/learning-devops/wiki/Learn-to-live-in-terminal)
 * [Networking & security](https://github.com/kh-elbrus/learning-devops/wiki/Networking-&-Security)
