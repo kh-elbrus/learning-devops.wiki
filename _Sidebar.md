@@ -32,6 +32,7 @@
   * [Prometheus](https://github.com/kh-elbrus/learning-devops/wiki/Prometheus)
 * Cloud Providers
   * [AWS](https://github.com/kh-elbrus/learning-devops/wiki/AWS-Cloud-Practitioner-Essentials)
+  * [AWS SysOps Administrator certification](https://github.com/kh-elbrus/learning-devops/wiki/AWS-Certified-SysOps-Administrator)
   * [Azure](https://github.com/kh-elbrus/learning-devops/wiki/Cloud-Providers---Azure)
 * [DevOps & SRE books](https://github.com/kh-elbrus/learning-devops/wiki/DevOps-&-SRE-Books)
 * [DevOps Cheat Sheet](https://github.com/kh-elbrus/learning-devops/wiki/Cheat-Sheet)
